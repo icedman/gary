@@ -1,0 +1,8 @@
+{
+  "name": "Gary",
+  "description": "AI provider accessible to Gnome's search",
+  "uuid": "gary@icedman.github.com",
+  "shell-version": [
+    "48"
+  ]
+}
